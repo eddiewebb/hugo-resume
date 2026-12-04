@@ -78,7 +78,7 @@ Left navigation menu and section titles handle multiple languages. Use `defaultC
 ## CMS Editor with Netlify CMS
 **Does not require deployment to Netlify!**
 
-[Netlify CMS](https://www.netlifycms.org/) is an open source project that enables CMS like experience for static site generation tools like Hugo. This theme includes a fully working integration and guide in [exampleSite/static/admin](https://github.com/eddiewebb/hugo-resume/blob/master/exampleSite/static/admin)
+[Netlify CMS](https://decapcms.org/) is an open source project that enables CMS like experience for static site generation tools like Hugo. This theme includes a fully working integration and guide in [exampleSite/static/admin](https://github.com/eddiewebb/hugo-resume/blob/master/exampleSite/static/admin)
 
 ![CMS integration](/images/cms.png)
 
